@@ -1,0 +1,1 @@
+Today we styled the editor and hooked up backend evaluation. that's it. also chatted about reagent.
